@@ -1,0 +1,275 @@
+!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ร้านขายครีม</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+        .product {
+            background: white;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #total {
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🛒 ร้านขายครีม</h1>
+
+    <div class="product">
+        <h2>กันแดดNIVEA</h2>
+        <p>ราคา: 89 บาท</p>
+        <button onclick="addPrice(89)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>เจลว่านห่างจระเข้</h2>
+        <p>ราคา: 49 บาท</p>
+        <button onclick="addPrice(49)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>โดสฟ้า</h2>
+        <p>ราคา: 199 บาท</p>
+        <button onclick="addPrice(199)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ครีมเผือก</h2>
+        <p>ราคา: 159 บาท</p>
+        <button onclick="addPrice(159)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กลูต้า ครีมมี่</h2>
+        <p>ราคา: 89 บาท</p>
+        <button onclick="addPrice(89)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กันแดดหน้าClear nose</h2>
+        <p>ราคา: 39 บาท</p>
+        <button onclick="addPrice(39)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>เจลแต้มสิว</h2>
+        <p>ราคา: 59 บาท</p>
+        <button onclick="addPrice(59)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>คลีนซิ่ง</h2>
+        <p>ราคา: 159 บาท</p>
+        <button onclick="addPrice(159)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>เจลมะเขือเทศ</h2>
+        <p>ราคา: 89 บาท</p>
+        <button onclick="addPrice(89)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>เจลดรากอนบัด</h2>
+        <p>ราคา: 39 บาท</p>
+        <button onclick="addPrice(39)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>มอยส์สมููทโตะ</h2>
+        <p>ราคา: 49 บาท</p>
+        <button onclick="addPrice(49)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ครีมอันยองอี</h2>
+        <p>ราคา: 279 บาท</p>
+        <button onclick="addPrice(279)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>เจลใบบัวบก</h2>
+        <p>ราคา: 89 บาท</p>
+        <button onclick="addPrice(89)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ครีมเอมมี่</h2>
+        <p>ราคา: 59 บาท</p>
+        <button onclick="addPrice(59)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>กลูต้าเรยา</h2>
+        <p>ราคา: 169 บาท</p>
+        <button onclick="addPrice(169)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>ครีม NK</h2>
+        <p>ราคา: 159 บาท</p>
+        <button onclick="addPrice(159)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <div class="product">
+        <h2>เรตินอลทาคอ</h2>
+        <p>ราคา: 39 บาท</p>
+        <button onclick="addPrice(39)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>สคับผิวมะขาม</h2>
+        <p>ราคา: 109 บาท</p>
+        <button onclick="addPrice(109)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ครีมอีผ่อง</h2>
+        <p>ราคา: 169 บาท</p>
+        <button onclick="addPrice(169)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ครีมม้าลาย</h2>
+        <p>ราคา: 159 บาท</p>
+        <button onclick="addPrice(159)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>โลชั่น เภษัท</h2>
+        <p>ราคา: 69 บาท</p>
+        <button onclick="addPrice(69)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>มาร์คหน้าอีโก้</h2>
+        <p>ราคา: 99 บาท</p>
+        <button onclick="addPrice(99)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ครีมแล็บ</h2>
+        <p>ราคา: 19 บาท</p>
+        <button onclick="addPrice(19)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>เซรั่มvitc</h2>
+        <p>ราคา: 59 บาท</p>
+        <button onclick="addPrice(59)">เพิ่มลงตะกร้า</button>
+    
+    </div><div class="product">
+        <h2>เซรั่มลดสิว NIVEA</h2>
+        <p>ราคา: 29 บาท</p>
+        <button onclick="addPrice(29)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>น้ำหอม TK</h2>
+        <p>ราคา: 85 บาท</p>
+        <button onclick="addPrice(85)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>น้ำตบลานอส</h2>
+        <p>ราคา: 390 บาท</p>
+        <button onclick="addPrice(390)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>โฟมล้างหน้า</h2>
+        <p>ราคา: 79 บาท</p>
+        <button onclick="addPrice(79)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>น้ำยาล้างจุดซ่อนเร้น</h2>
+        <p>ราคา: 69 บาท</p>
+        <button onclick="addPrice(69)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>โดสไฮโดร</h2>
+        <p>ราคา: 199 บาท</p>
+        <button onclick="addPrice(199)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ทิชชู่</h2>
+        <p>ราคา: 20 บาท</p>
+        <button onclick="addPrice(20)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>โทนเนอร์แพด</h2>
+        <p>ราคา: 89 บาท</p>
+        <button onclick="addPrice(89)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>สำลีแผ่น</h2>
+        <p>ราคา: 25 บาท</p>
+        <button onclick="addPrice(25)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>สบู่ผิวขาว</h2>
+        <p>ราคา: 39 บาท</p>
+        <button onclick="addPrice(39)">เพิ่มลงตะกร้า</button>
+    </div><div class="product">
+        <h2>โดสดำ</h2>
+        <p>ราคา: 159 บาท</p>
+        <button onclick="addPrice(159)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>โดสขาว</h2>
+        <p>ราคา: 159 บาท</p>
+        <button onclick="addPrice(159)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>น้ำตบฮาดะลาโบะ</h2>
+        <p>ราคา: 189 บาท</p>
+        <button onclick="addPrice(189)">เพิ่มลงตะกร้า</button>
+    </div><div class="product">
+        <h2>ครีมทาจักกะแร้</h2>
+        <p>ราคา: 59 บาท</p>
+        <button onclick="addPrice(59)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>โรออล</h2>
+        <p>ราคา: 79 บาท</p>
+        <button onclick="addPrice(79)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>น้ำยาปรับผ้านุ่ม</h2>
+        <p>ราคา: 29 บาท</p>
+        <button onclick="addPrice(29)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>กิ๊ฟติดผม</h2>
+        <p>ราคา: 5 บาท</p>
+        <button onclick="addPrice(5)">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product">
+        <h2>ลิปสติก</h2>
+        <p>ราคา: 59 บาท</p>
+        <button onclick="addPrice(59)">เพิ่มลงตะกร้า</button>
+    </div>
+
+    <hr>
+    <p id="total">ราคารวม: 0 บาท</p>
+
+    <script>
+        let total = 0;
+
+        function addPrice(price) {
+            total += price;
+            document.getElementById("total").innerHTML =
+                "ราคารวม: " + total + " บาท";
+        }
+    </script>
+
+</body>
+</html>
